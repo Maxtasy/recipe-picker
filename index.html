@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="de">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Pick five random dinner ideas for the week." />
-    <title>Recipe picker</title>
+    <meta name="description" content="Fünf zufällige Ideen fürs Abendessen der Woche." />
+    <title>Rezeptauswahl</title>
     <link rel="icon" type="image/svg+xml" href="design/assets/maxtasy.svg" />
     <link rel="stylesheet" href="design/styles.css" />
     <link rel="stylesheet" href="styles.css" />
@@ -19,10 +19,13 @@
   <body>
     <main class="container">
       <header class="page-header">
-        <h1>Recipe picker</h1>
-        <p class="lede">Five dinner ideas for the week, picked at random.</p>
+        <h1>Rezeptauswahl</h1>
+        <p class="lede">Fünf Ideen fürs Abendessen der Woche, zufällig gewählt.</p>
         <button id="generateBtn" class="mx-btn mx-btn--primary mx-btn--lg" disabled>
-          Pick 5 recipes
+          5 Rezepte auswählen
+        </button>
+        <button id="resetBtn" class="mx-btn mx-btn--ghost mx-btn--sm" hidden>
+          Verlauf zurücksetzen
         </button>
       </header>
 
@@ -31,8 +34,8 @@
     </main>
 
     <footer>
-      <span>Total recipes: <span id="totalRecipes" class="mono">–</span></span>
-      <span>Last updated: <time datetime="2026-12-15">December 15th, 2026</time></span>
+      <span>Rezepte insgesamt: <span id="totalRecipes" class="mono">–</span></span>
+      <span>Zuletzt aktualisiert: <time datetime="2026-12-15">15. Dezember 2026</time></span>
     </footer>
 
     <script src="app.js"></script>

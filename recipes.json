@@ -238,5 +238,296 @@
     "title": "Spinat mit Kartoffeln und Spiegelei",
     "ingredients": ["Rahmspinat (TK)", "Kartoffeln", "Eier"],
     "link": null
+  },
+  {
+    "title": "Käsespätzle",
+    "ingredients": ["Spätzle", "Bergkäse", "Röstzwiebeln", "Schnittlauch"],
+    "link": null
+  },
+  {
+    "title": "Kartoffelpuffer mit Apfelmus",
+    "ingredients": ["Kartoffeln", "Eier", "Zwiebel", "Mehl", "Apfelmus"],
+    "link": null
+  },
+  {
+    "title": "Milchreis mit Zimt und Zucker",
+    "ingredients": ["Milchreis", "Milch", "Zucker", "Zimt"],
+    "link": null
+  },
+  {
+    "title": "Nudelauflauf mit Brokkoli",
+    "ingredients": ["Nudeln", "Brokkoli", "Sahne", "Reibekäse", "Schinkenwürfel"],
+    "link": null
+  },
+  {
+    "title": "Tomatensuppe mit Nudeln",
+    "ingredients": ["Passierte Tomaten", "Gemüsebrühe", "Sahne", "Suppennudeln", "Zwiebel"],
+    "link": null
+  },
+  {
+    "title": "Gemüsesuppe mit Einlage",
+    "ingredients": ["Suppengemüse", "Kartoffeln", "Gemüsebrühe", "Suppennudeln"],
+    "link": null
+  },
+  {
+    "title": "Hühnersuppe",
+    "ingredients": ["Suppenhuhn", "Suppengemüse", "Suppennudeln", "Petersilie"],
+    "link": null
+  },
+  {
+    "title": "Eierkuchen mit Obst",
+    "ingredients": ["Mehl", "Eier", "Milch", "Banane", "Erdbeeren"],
+    "link": null
+  },
+  {
+    "title": "Bratkartoffeln mit Spiegelei",
+    "ingredients": ["Kartoffeln", "Zwiebel", "Speck", "Eier"],
+    "link": null
+  },
+  {
+    "title": "Kartoffelsalat mit Würstchen",
+    "ingredients": ["Kartoffeln", "Gemüsebrühe", "Essiggurken", "Zwiebel", "Wiener Würstchen"],
+    "link": null
+  },
+  {
+    "title": "Currywurst mit Pommes",
+    "ingredients": ["Bratwurst", "Ketchup", "Currypulver", "Pommes"],
+    "link": null
+  },
+  {
+    "title": "Bratwurst mit Kartoffelpüree und Sauerkraut",
+    "ingredients": ["Bratwürste", "Kartoffeln", "Milch", "Sauerkraut"],
+    "link": null
+  },
+  {
+    "title": "Spaghetti Aglio e Olio",
+    "ingredients": ["Spaghetti", "Knoblauch", "Olivenöl", "Petersilie", "Chiliflocken"],
+    "link": null
+  },
+  {
+    "title": "Spaghetti mit Tomatensauce und Parmesan",
+    "ingredients": ["Spaghetti", "Passierte Tomaten", "Zwiebel", "Parmesan"],
+    "link": null
+  },
+  {
+    "title": "Lasagne",
+    "ingredients": [
+      "Lasagneplatten",
+      "Hackfleisch",
+      "Passierte Tomaten",
+      "Béchamelsauce",
+      "Reibekäse"
+    ],
+    "link": null
+  },
+  {
+    "title": "Gemüselasagne",
+    "ingredients": ["Lasagneplatten", "Zucchini", "Paprika", "Passierte Tomaten", "Mozzarella"],
+    "link": null
+  },
+  {
+    "title": "Nudeln mit Pesto",
+    "ingredients": ["Nudeln", "Basilikumpesto", "Parmesan", "Cherrytomaten"],
+    "link": null
+  },
+  {
+    "title": "Nudeln mit Lachs-Sahne-Sauce",
+    "ingredients": ["Bandnudeln", "Räucherlachs", "Sahne", "Dill", "Zitrone"],
+    "link": null
+  },
+  {
+    "title": "Penne Arrabbiata",
+    "ingredients": ["Penne", "Passierte Tomaten", "Knoblauch", "Chiliflocken", "Olivenöl"],
+    "link": null
+  },
+  {
+    "title": "Pasta alla Norma",
+    "ingredients": ["Penne", "Auberginen", "Passierte Tomaten", "Ricotta", "Basilikum"],
+    "link": null
+  },
+  {
+    "title": "Gnocchi mit Tomaten-Mozzarella-Sauce",
+    "ingredients": ["Gnocchi", "Passierte Tomaten", "Mozzarella", "Basilikum"],
+    "link": null
+  },
+  {
+    "title": "Gnocchi-Gemüse-Pfanne",
+    "ingredients": ["Gnocchi", "Zucchini", "Paprika", "Frischkäse", "Zwiebel"],
+    "link": null
+  },
+  {
+    "title": "Risotto mit Pilzen",
+    "ingredients": ["Risottoreis", "Champignons", "Zwiebel", "Gemüsebrühe", "Parmesan"],
+    "link": null
+  },
+  {
+    "title": "Kürbissuppe",
+    "ingredients": ["Hokkaido-Kürbis", "Zwiebel", "Kartoffel", "Gemüsebrühe", "Sahne"],
+    "link": null
+  },
+  {
+    "title": "Hähnchen-Curry mit Reis",
+    "ingredients": ["Hähnchenbrust", "Kokosmilch", "Currypaste", "Paprika", "Reis"],
+    "link": null
+  },
+  {
+    "title": "Hähnchen-Nuggets mit Ofengemüse",
+    "ingredients": ["Hähnchen-Nuggets", "Karotten", "Brokkoli", "Olivenöl"],
+    "link": null
+  },
+  {
+    "title": "Hähnchenbrust mit Rahmsauce und Reis",
+    "ingredients": ["Hähnchenbrust", "Sahne", "Champignons", "Reis"],
+    "link": null
+  },
+  {
+    "title": "Schnitzel mit Kartoffelsalat",
+    "ingredients": ["Schweineschnitzel", "Paniermehl", "Eier", "Mehl", "Kartoffelsalat"],
+    "link": null
+  },
+  {
+    "title": "Cordon bleu mit Pommes",
+    "ingredients": ["Cordon bleu", "Pommes", "Salat"],
+    "link": null
+  },
+  {
+    "title": "Frikadellen mit Kartoffeln und Erbsen-Möhren-Gemüse",
+    "ingredients": ["Hackfleisch", "Brötchen", "Ei", "Kartoffeln", "Erbsen-Möhren-Gemüse"],
+    "link": null
+  },
+  {
+    "title": "Königsberger Klopse",
+    "ingredients": ["Hackfleisch", "Kapern", "Sahne", "Kartoffeln", "Brötchen"],
+    "link": null
+  },
+  {
+    "title": "Tacos",
+    "ingredients": ["Taco-Schalen", "Hackfleisch", "Taco-Gewürz", "Salat", "Reibekäse"],
+    "link": null
+  },
+  {
+    "title": "Nachos überbacken",
+    "ingredients": ["Tortilla-Chips", "Reibekäse", "Mais", "Kidneybohnen", "Salsa"],
+    "link": null
+  },
+  {
+    "title": "Wraps mit Hähnchen und Salat",
+    "ingredients": ["Weizentortillas", "Hähnchenbrust", "Salat", "Gurke", "Joghurtsauce"],
+    "link": null
+  },
+  {
+    "title": "Gemüse-Frittata",
+    "ingredients": ["Eier", "Kartoffeln", "Paprika", "Zucchini", "Feta"],
+    "link": null
+  },
+  {
+    "title": "Omelett mit Schinken und Käse",
+    "ingredients": ["Eier", "Schinken", "Reibekäse", "Schnittlauch"],
+    "link": null
+  },
+  {
+    "title": "Kartoffel-Lauch-Suppe",
+    "ingredients": ["Kartoffeln", "Lauch", "Gemüsebrühe", "Sahne"],
+    "link": null
+  },
+  {
+    "title": "Erbsensuppe mit Würstchen",
+    "ingredients": ["Erbsen (TK)", "Kartoffeln", "Gemüsebrühe", "Wiener Würstchen"],
+    "link": null
+  },
+  {
+    "title": "Blumenkohl-Käse-Auflauf",
+    "ingredients": ["Blumenkohl", "Sahne", "Reibekäse", "Muskat"],
+    "link": null
+  },
+  {
+    "title": "Brokkoli-Kartoffel-Auflauf",
+    "ingredients": ["Brokkoli", "Kartoffeln", "Sahne", "Reibekäse"],
+    "link": null
+  },
+  {
+    "title": "Zucchini-Puffer mit Kräuterquark",
+    "ingredients": ["Zucchini", "Eier", "Mehl", "Quark", "Schnittlauch"],
+    "link": null
+  },
+  {
+    "title": "Rührei-Wraps",
+    "ingredients": ["Weizentortillas", "Eier", "Frischkäse", "Schnittlauch"],
+    "link": null
+  },
+  {
+    "title": "Gebackener Feta mit Ofengemüse",
+    "ingredients": ["Feta", "Cherrytomaten", "Paprika", "Zwiebel", "Olivenöl"],
+    "link": null
+  },
+  {
+    "title": "Reis mit Hackfleisch-Gemüse-Pfanne",
+    "ingredients": ["Reis", "Hackfleisch", "Paprika", "Mais", "Tomatenmark"],
+    "link": null
+  },
+  {
+    "title": "Nasi Goreng",
+    "ingredients": ["Reis", "Eier", "Hähnchenbrust", "TK-Gemüse", "Sojasauce"],
+    "link": null
+  },
+  {
+    "title": "Gebratene Nudeln mit Gemüse",
+    "ingredients": ["Mie-Nudeln", "TK-Gemüse", "Eier", "Sojasauce"],
+    "link": null
+  },
+  {
+    "title": "Kartoffelgulasch",
+    "ingredients": ["Kartoffeln", "Wiener Würstchen", "Paprika", "Zwiebel", "Tomatenmark"],
+    "link": null
+  },
+  {
+    "title": "Linseneintopf",
+    "ingredients": ["Tellerlinsen", "Suppengemüse", "Kartoffeln", "Speck", "Essig"],
+    "link": null
+  },
+  {
+    "title": "Pellkartoffeln mit Quark und Leinöl",
+    "ingredients": ["Kartoffeln", "Quark", "Leinöl", "Schnittlauch"],
+    "link": null
+  },
+  {
+    "title": "Grießbrei mit Früchten",
+    "ingredients": ["Weichweizengrieß", "Milch", "Zucker", "Kirschen"],
+    "link": null
+  },
+  {
+    "title": "Germknödel mit Vanillesauce",
+    "ingredients": ["Germknödel (Kühlregal)", "Vanillesauce", "Mohn", "Zucker"],
+    "link": null
+  },
+  {
+    "title": "Dampfnudeln mit Vanillesauce",
+    "ingredients": ["Mehl", "Hefe", "Milch", "Zucker", "Vanillesauce"],
+    "link": null
+  },
+  {
+    "title": "Nudelsalat",
+    "ingredients": ["Nudeln", "Mayonnaise", "Gewürzgurken", "Mais", "Fleischwurst"],
+    "link": null
+  },
+  {
+    "title": "Griechischer Nudelsalat",
+    "ingredients": ["Fusilli", "Feta", "Gurke", "Cherrytomaten", "Oliven"],
+    "link": null
+  },
+  {
+    "title": "Selbstgemachte Burger mit Ofenkartoffeln",
+    "ingredients": ["Burger-Buns", "Rinderhack", "Käsescheiben", "Salat", "Kartoffeln"],
+    "link": null
+  },
+  {
+    "title": "Gefüllte Ofenkartoffeln",
+    "ingredients": ["Kartoffeln", "Quark", "Schinkenwürfel", "Reibekäse"],
+    "link": null
+  },
+  {
+    "title": "Pizza-Schnecken",
+    "ingredients": ["Blätterteig", "Tomatenmark", "Reibekäse", "Salami"],
+    "link": null
   }
 ]
