@@ -1,3 +1,5 @@
+/* App styles. Tokens and components come from design/ (Maxtasy design system). */
+
 *,
 *::before,
 *::after {
@@ -5,76 +7,167 @@
 }
 
 body {
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  height: 100vh;
-  font-family: system-ui, sans-serif;
-  background: #f5f5f5;
+}
+
+.container {
+  flex: 1;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: var(--space-12) var(--space-4) var(--space-8);
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: var(--space-6);
+}
+
+h1 {
   margin: 0;
-  padding: 40px 10px;
+  font: var(--type-h1);
+  letter-spacing: var(--tracking-tight);
+}
+
+.lede {
+  margin: var(--space-2) 0 var(--space-5);
+  color: var(--text-secondary);
+}
+
+.status {
+  min-height: 1.5em;
+  margin: 0 0 var(--space-3);
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.status.error {
+  color: var(--danger-text);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Recipe cards: flat surface, 1px border, sharp corners, never nested. */
+.recipe {
+  background: var(--surface-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  box-shadow: var(--highlight-top);
+  margin: var(--space-2) 0;
+  transition: border-color var(--duration-fast) var(--ease-out);
+}
+
+.recipe:hover {
+  border-color: var(--border-strong);
+}
+
+.recipe-header {
+  all: unset;
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  cursor: pointer;
+  font: var(--type-h3);
+  letter-spacing: var(--tracking-snug);
+}
+
+.recipe-header:hover {
+  background: var(--card-hover);
+}
+
+.recipe-header:focus-visible {
+  box-shadow: var(--focus-ring);
+}
+
+.chevron {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--text-tertiary);
+  border-bottom: 2px solid var(--text-tertiary);
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform var(--duration-base) var(--ease-out);
+}
+
+.recipe.open .chevron {
+  transform: rotate(-135deg) translateY(-2px);
+}
+
+/* Height animation without measuring: grid row 0fr -> 1fr. */
+.recipe-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--duration-slow) var(--ease-out);
+}
+
+.recipe.open .recipe-content {
+  grid-template-rows: 1fr;
+}
+
+.recipe-content-inner {
+  overflow: hidden;
+  padding: 0 var(--space-4);
+  visibility: hidden;
+  transition: visibility 0s linear var(--duration-slow);
+}
+
+.recipe.open .recipe-content-inner {
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+.recipe-content-inner > :first-child {
+  margin-top: var(--space-1);
+}
+
+.recipe-content-inner > :last-child {
+  margin-bottom: var(--space-4);
+}
+
+.label {
+  display: block;
+  font: var(--type-label);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-1-5);
+}
+
+ul {
+  margin: 0 0 var(--space-4);
+  padding-left: var(--space-5);
+}
+
+li {
+  margin: var(--space-0-5) 0;
+}
+
+.recipe-content-inner p {
+  margin: 0;
+  overflow-wrap: anywhere;
 }
 
 footer {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 4px;
+  gap: var(--space-1);
+  padding: var(--space-4);
+  font: var(--type-caption);
+  color: var(--text-tertiary);
 }
 
-.container {
-  flex: 1;
-  max-width: 600px;
-  margin: auto;
-}
-
-h1 {
-  text-align: center;
-}
-
-button {
-  display: block;
-  margin: 20px auto;
-  padding: 10px 20px;
-  font-size: 16px;
-  border: none;
-  border-radius: 6px;
-  background: #2f7df6;
-  color: white;
-  cursor: pointer;
-}
-
-button:hover {
-  background: #1f5fd1;
-}
-
-.recipe {
-  background: white;
-  margin: 10px 0;
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-}
-
-.recipe-header {
-  padding: 14px;
-  cursor: pointer;
-  font-weight: 600;
-  display: flex;
-  justify-content: space-between;
-}
-
-.recipe-content {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.35s ease;
-  padding: 0 14px;
-}
-
-.recipe-content-inner {
-  padding-bottom: 14px;
-}
-
-ul {
-  margin-top: 6px;
+@media (prefers-reduced-motion: reduce) {
+  .recipe-content,
+  .chevron,
+  .recipe {
+    transition: none;
+  }
 }
