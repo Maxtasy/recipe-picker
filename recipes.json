@@ -26,7 +26,7 @@
   },
   {
     "title": "Kartoffelgratin",
-    "ingredients": ["Kartoffeln", "Hackfleisch", "Sahne", "Gratinäse"],
+    "ingredients": ["Kartoffeln", "Hackfleisch", "Sahne", "Gratinkäse"],
     "link": null
   },
   {
@@ -98,7 +98,7 @@
   },
   {
     "title": "Gulasch",
-    "ingredients": ["Gulasch", "Schalotten", "Rinderfond", "Tomatenmark", "knoblauch"],
+    "ingredients": ["Gulasch", "Schalotten", "Rinderfond", "Tomatenmark", "Knoblauch"],
     "link": "https://emmikochteinfach.de/klassisches-rindergulasch/#wprm-recipe-container-4926"
   },
   {
@@ -156,6 +156,87 @@
   {
     "title": "Rouladen",
     "ingredients": ["Rouladen", "Senf", "Zwiebeln", "Speck", "Gurken"],
+    "link": null
+  },
+  {
+    "title": "Tortellini in Sahnesauce",
+    "ingredients": ["Tortellini (Kühlregal)", "Sahne", "Schinkenwürfel", "TK-Erbsen", "Parmesan"],
+    "link": null
+  },
+  {
+    "title": "Nudeln mit Tomatensauce und Mozzarella",
+    "ingredients": ["Nudeln", "Passierte Tomaten", "Zwiebel", "Mozzarella", "Basilikum"],
+    "link": null
+  },
+  {
+    "title": "Kartoffelsuppe mit Würstchen",
+    "ingredients": ["Kartoffeln", "Karotten", "Zwiebel", "Gemüsebrühe", "Wiener Würstchen"],
+    "link": null
+  },
+  {
+    "title": "Fischstäbchen mit Kartoffelpüree und Erbsen",
+    "ingredients": ["Fischstäbchen", "Kartoffeln", "Milch", "Butter", "TK-Erbsen"],
+    "link": null
+  },
+  {
+    "title": "Rührei mit Brot und Rohkost",
+    "ingredients": ["Eier", "Milch", "Brot", "Gurke", "Cherrytomaten"],
+    "link": null
+  },
+  {
+    "title": "Gemüse-Quesadillas",
+    "ingredients": ["Weizentortillas", "Reibekäse", "Mais", "Paprika", "Kidneybohnen"],
+    "link": null
+  },
+  {
+    "title": "Reispfanne mit Hähnchen und Gemüse",
+    "ingredients": ["Reis", "Hähnchenbrust", "TK-Gemüse", "Sojasauce"],
+    "link": null
+  },
+  {
+    "title": "Kartoffel-Gemüse-Pfanne mit Ei",
+    "ingredients": ["Kartoffeln", "Paprika", "Zucchini", "Zwiebel", "Eier"],
+    "link": null
+  },
+  {
+    "title": "Hot Dogs",
+    "ingredients": ["Hot-Dog-Brötchen", "Würstchen", "Röstzwiebeln", "Ketchup", "Senf"],
+    "link": null
+  },
+  {
+    "title": "Gemüsereis mit Spiegelei",
+    "ingredients": ["Reis", "TK-Gemüse", "Eier", "Sojasauce"],
+    "link": null
+  },
+  {
+    "title": "Selbstgemachte Pizzabrötchen",
+    "ingredients": ["Baguettebrötchen", "Tomatenmark", "Reibekäse", "Salami", "Oregano"],
+    "link": null
+  },
+  {
+    "title": "Kaiserschmarrn",
+    "ingredients": ["Mehl", "Eier", "Milch", "Zucker", "Rosinen", "Apfelmus"],
+    "link": null
+  },
+  {
+    "title": "Linsensuppe mit Würstchen",
+    "ingredients": [
+      "Tellerlinsen",
+      "Suppengemüse",
+      "Kartoffeln",
+      "Gemüsebrühe",
+      "Wiener Würstchen"
+    ],
+    "link": null
+  },
+  {
+    "title": "Ofenkartoffeln mit Kräuterquark",
+    "ingredients": ["Kartoffeln", "Quark", "Schnittlauch", "Olivenöl", "Salz"],
+    "link": null
+  },
+  {
+    "title": "Spinat mit Kartoffeln und Spiegelei",
+    "ingredients": ["Rahmspinat (TK)", "Kartoffeln", "Eier"],
     "link": null
   }
 ]
