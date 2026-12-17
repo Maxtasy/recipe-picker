@@ -111,13 +111,6 @@ function createCard(recipe, index) {
     p.textContent = 'Kein Link vorhanden';
   }
   inner.append(p);
-
-  const actions = el('div', 'recipe-actions');
-  const reroll = el('button', 'mx-btn mx-btn--secondary mx-btn--sm', 'Neu würfeln');
-  reroll.type = 'button';
-  reroll.addEventListener('click', () => rerollAt(card));
-  actions.append(reroll);
-  inner.append(actions);
   content.append(inner);
 
   header.addEventListener('click', () => {
@@ -133,30 +126,47 @@ function createCard(recipe, index) {
   });
 
   card.append(header, content);
-  return card;
+
+  // Re-roll sits next to the accordion, not inside it (Maxtasy secondary icon button + tooltip).
+  const row = el('div', 'recipe-row');
+  const anchor = el('span', 'mx-tooltip-anchor');
+  const reroll = el('button', 'mx-btn mx-btn--secondary mx-iconbtn recipe-reroll');
+  reroll.type = 'button';
+  reroll.setAttribute('aria-label', `${recipe.title} neu würfeln`);
+  const icon = el('span', 'mx-icon');
+  icon.style.width = icon.style.height = '16px';
+  icon.style.setProperty('--mx-icon', 'url("https://unpkg.com/lucide-static@0.460.0/icons/dices.svg")');
+  icon.setAttribute('aria-hidden', 'true');
+  reroll.append(icon);
+  reroll.addEventListener('click', () => rerollAt(row));
+  const tip = el('span', 'mx-tooltip', 'Neu würfeln');
+  tip.setAttribute('role', 'tooltip');
+  anchor.append(reroll, tip);
+  row.append(card, anchor);
+  return row;
 }
 
 function updateControls() {
   const left = unseen().length;
   generateBtn.disabled = recipes.length === 0 || left === 0;
-  container.querySelectorAll('.recipe-actions button').forEach((b) => (b.disabled = left === 0));
+  container.querySelectorAll('.recipe-reroll').forEach((b) => (b.disabled = left === 0));
   resetBtn.hidden = seen.size === 0;
   if (recipes.length && left === 0) {
     setStatus(`Alle ${recipes.length} Rezepte wurden gezeigt. Setze den Verlauf zurück, um neu zu starten.`);
   }
 }
 
-function rerollAt(card) {
+function rerollAt(row) {
   const pool = unseen();
   if (pool.length === 0) return;
-  const index = [...container.children].indexOf(card);
+  const index = [...container.children].indexOf(row);
   const pick = pool[Math.floor(Math.random() * pool.length)];
   seen.add(pick.title);
   current[index] = pick.title;
   saveSession();
   const fresh = createCard(pick, index);
-  card.replaceWith(fresh);
-  fresh.querySelector('.recipe-header').focus();
+  row.replaceWith(fresh);
+  fresh.querySelector('.recipe-reroll').focus();
   updateControls();
   if (pool.length > 1) setStatus(`Noch ${pool.length - 1} ungesehene Rezepte.`);
 }

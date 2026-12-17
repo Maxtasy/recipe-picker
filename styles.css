@@ -187,6 +187,40 @@ footer {
   display: none;
 }
 
-.recipe-actions {
-  padding-bottom: var(--space-4);
+/* Row: accordion card + re-roll icon button beside it. */
+.recipe-row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin: var(--space-2) 0;
+}
+
+.recipe-row .recipe {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.recipe-row .mx-tooltip-anchor {
+  flex: none;
+}
+
+/* Match the accordion header height (16px padding + 24px line). */
+.recipe-reroll {
+  width: var(--control-lg);
+  height: var(--control-lg);
+  margin-top: var(--space-2);
+}
+
+/* Tooltip: hidden until hover / keyboard focus. */
+.recipe-row .mx-tooltip {
+  display: none;
+  right: 0;
+  left: auto;
+  transform: none;
+}
+
+.recipe-row .mx-tooltip-anchor:hover .mx-tooltip,
+.recipe-row .mx-tooltip-anchor:has(:focus-visible) .mx-tooltip {
+  display: inline-flex;
 }

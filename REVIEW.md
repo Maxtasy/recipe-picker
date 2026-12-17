@@ -26,5 +26,5 @@ All are mild in flavor, quick to make and easy to adapt for a child.
 ## Update: German UI, 100 recipes, re-roll, no repeats
 - UI is German only (`lang="de"`).
 - 100 recipes, unique titles.
-- Each card has "Neu würfeln" to replace just that recipe.
+- Each recipe has a secondary icon button (dice, with tooltip "Neu würfeln") beside the accordion that replaces just that recipe.
 - Shown recipes are tracked in `sessionStorage`: no repeats within a tab session, current picks survive reload, a new tab starts fresh. "Verlauf zurücksetzen" clears history (current picks stay excluded).
