@@ -1,0 +1,6 @@
+html{ -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+body{ margin:0; background: var(--bg-app); color: var(--text-primary); font: var(--type-body); }
+a{ color: var(--accent-text); text-decoration: none; text-underline-offset: 3px; }
+a:hover{ color: var(--accent-hover); text-decoration: underline; }
+code, kbd, pre{ font-family: var(--font-mono); }
+::selection{ background: var(--selection); }

@@ -1,0 +1,172 @@
+/* Maxtasy color tokens. Dark-first; neutrals are cool (hue 255). */
+:root{
+  color-scheme: dark;
+  /* Neutral ramp */
+  --mx-gray-0:   oklch(0.135 0.006 255);
+  --mx-gray-50:  oklch(0.160 0.007 255);
+  --mx-gray-100: oklch(0.185 0.008 255);
+  --mx-gray-150: oklch(0.215 0.009 255);
+  --mx-gray-200: oklch(0.255 0.010 255);
+  --mx-gray-300: oklch(0.325 0.011 255);
+  --mx-gray-400: oklch(0.450 0.012 255);
+  --mx-gray-500: oklch(0.600 0.012 255);
+  --mx-gray-600: oklch(0.715 0.010 255);
+  --mx-gray-700: oklch(0.820 0.008 255);
+  --mx-gray-800: oklch(0.905 0.006 255);
+  --mx-gray-900: oklch(0.970 0.004 255);
+
+  /* Brand triad (logo colors) */
+  --mx-mint:   oklch(0.790 0.150 162);
+  --mx-sky:    oklch(0.770 0.140 232);
+  --mx-indigo: oklch(0.590 0.200 277);
+  --logo-mint:   #3ad69b;
+  --logo-sky:    #38bdf8;
+  --logo-indigo: #6366f1;
+
+  /* Status hues */
+  --mx-green:  oklch(0.760 0.150 155);
+  --mx-amber:  oklch(0.820 0.150 80);
+  --mx-red:    oklch(0.690 0.180 22);
+
+  /* ---- Semantic aliases ---- */
+  --bg-app:        var(--mx-gray-0);
+  --surface-1:     var(--mx-gray-50);   /* cards, panels, sidebars */
+  --surface-2:     var(--mx-gray-100);  /* inputs, raised rows */
+  --surface-3:     var(--mx-gray-150);  /* hover fill */
+  --surface-4:     var(--mx-gray-200);  /* pressed / selected fill */
+  --surface-overlay: oklch(0.08 0.005 255 / 0.66);
+
+  --border-subtle:  var(--mx-gray-150);
+  --border-default: var(--mx-gray-200);
+  --border-strong:  var(--mx-gray-300);
+
+  --text-primary:   var(--mx-gray-900);
+  --text-secondary: var(--mx-gray-600);
+  --text-tertiary:  var(--mx-gray-500);
+  --text-disabled:  var(--mx-gray-400);
+  --text-on-accent: oklch(0.985 0.004 277);
+
+  /* Accent = logo indigo (#6366F1), deepened slightly for white-label contrast */
+  --accent:         oklch(0.560 0.200 277);
+  --accent-hover:   oklch(0.610 0.190 277);
+  --accent-press:   oklch(0.500 0.190 277);
+  --accent-subtle:  oklch(0.590 0.200 277 / 0.18);
+  --accent-border:  oklch(0.590 0.200 277 / 0.50);
+  --accent-text:    oklch(0.740 0.130 277);
+
+  --success:        var(--mx-green);
+  --success-subtle: oklch(0.760 0.150 155 / 0.14);
+  --success-border: oklch(0.760 0.150 155 / 0.36);
+  --warning:        oklch(0.760 0.160 65);   /* same amber as expense */
+  --warning-hover:  oklch(0.810 0.140 65);
+  --warning-fg:     oklch(0.160 0.007 255);
+  --warning-text:   oklch(0.820 0.140 70);
+  --warning-subtle: oklch(0.760 0.160 65 / 0.14);
+  --warning-border: oklch(0.760 0.160 65 / 0.40);
+  --danger:         var(--mx-red);
+  --danger-text:    oklch(0.760 0.150 22);
+  --danger-subtle:  oklch(0.690 0.180 22 / 0.14);
+  --danger-border:  oklch(0.690 0.180 22 / 0.40);
+  --danger-hover:   oklch(0.640 0.190 22);
+  --danger-subtle-hover: oklch(0.690 0.180 22 / 0.22);
+  --danger-subtle-press: oklch(0.690 0.180 22 / 0.30);
+  /* Expense (Expense Tracker: money out) */
+  --expense:        oklch(0.760 0.160 65);
+  --expense-hover:  oklch(0.810 0.140 65);
+  --expense-fg:     oklch(0.160 0.007 255);
+  /* Income (Expense Tracker: money in), same value as accent */
+  --income:         oklch(0.560 0.200 277);
+  --income-hover:   oklch(0.610 0.190 277);
+  --income-fg:      oklch(0.985 0.004 277);
+  --info:           var(--mx-sky);
+  --info-subtle:    oklch(0.770 0.140 232 / 0.14);
+  --info-border:    oklch(0.770 0.140 232 / 0.40);
+
+  --focus-color: oklch(0.680 0.170 277 / 0.85);
+  --focus-ring: 0 0 0 2px var(--bg-app), 0 0 0 4px var(--focus-color);
+  --selection: oklch(0.590 0.200 277 / 0.40);
+
+  /* Component-level */
+  --card-hover:    var(--mx-gray-100);
+  --control-hover-border: var(--mx-gray-400);
+  --switch-thumb:  var(--mx-gray-700);
+  --tooltip-bg:    var(--mx-gray-200);
+  --tooltip-border: var(--mx-gray-300);
+  --tooltip-fg:    var(--mx-gray-900);
+}
+
+/* ---- Light theme ----
+   Apply with data-theme="light" on <html> or any container.
+   Hex values supplied by Max; derived values are marked (derived). */
+[data-theme="light"]{
+  color-scheme: light;
+  --logo-mint:   #22b07d;
+  --logo-sky:    #1fa3de;
+  --logo-indigo: #5457e0;
+
+  --bg-app:        #f6f7fb;
+  --surface-1:     #ffffff;
+  --surface-2:     #ffffff;
+  --surface-3:     #eef0f6;
+  --surface-4:     #e3e6ef;   /* (derived) pressed / selected */
+  --surface-overlay: rgb(21 24 35 / 0.40);
+
+  --border-subtle:  #dde1ea;
+  --border-default: #dde1ea;
+  --border-strong:  #c3c9d6;  /* (derived) hover */
+
+  --text-primary:   #151823;
+  --text-secondary: #5b6378;
+  --text-tertiary:  #6e768a;  /* (derived) 4.6:1 on white */
+  --text-disabled:  #a3a9b8;  /* (derived) */
+  --text-on-accent: #f5f5ff;
+
+  --accent:         #4f46e5;
+  --accent-hover:   #4338ca;
+  --accent-press:   #3730a3;  /* (derived) */
+  --accent-subtle:  rgb(79 70 229 / 0.10);
+  --accent-border:  rgb(79 70 229 / 0.35);
+  --accent-text:    #4f46e5;
+
+  --success:        #059669;
+  --success-subtle: rgb(5 150 105 / 0.10);
+  --success-border: rgb(5 150 105 / 0.35);
+  --warning:        #d97706;
+  --warning-hover:  #b45309;
+  --warning-fg:     #ffffff;
+  --warning-text:   #b45309;  /* text-safe amber on white */
+  --warning-subtle: rgb(217 119 6 / 0.12);
+  --warning-border: rgb(217 119 6 / 0.40);
+  --danger:         #dc2626;
+  --danger-hover:   #b91c1c;
+  --danger-text:    #b91c1c;
+  --danger-subtle:  rgb(220 38 38 / 0.08);
+  --danger-border:  rgb(220 38 38 / 0.35);
+  --danger-subtle-hover: rgb(220 38 38 / 0.14);
+  --danger-subtle-press: rgb(220 38 38 / 0.20);
+  --info:           #1fa3de;
+  --info-subtle:    rgb(31 163 222 / 0.10);
+  --info-border:    rgb(31 163 222 / 0.35);
+
+  --expense:        #d97706;
+  --expense-hover:  #b45309;
+  --expense-fg:     #ffffff;
+  --income:         #4f46e5;
+  --income-hover:   #4338ca;
+  --income-fg:      #f5f5ff;
+
+  --focus-color: rgb(79 70 229 / 0.55);
+  --selection: rgb(79 70 229 / 0.20);
+
+  --card-hover:    #fafbfd;   /* (derived) */
+  --control-hover-border: #a3a9b8;
+  --switch-thumb:  #ffffff;
+  --tooltip-bg:    #151823;
+  --tooltip-border: #151823;
+  --tooltip-fg:    #f6f7fb;
+
+  --shadow-sm: 0 1px 2px rgb(21 24 35 / 0.06);
+  --shadow-md: 0 4px 12px rgb(21 24 35 / 0.08), 0 1px 2px rgb(21 24 35 / 0.06);
+  --shadow-lg: 0 16px 40px rgb(21 24 35 / 0.14), 0 2px 6px rgb(21 24 35 / 0.06);
+  --highlight-top: 0 0 0 0 transparent;
+}

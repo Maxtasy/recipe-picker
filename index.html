@@ -1,23 +1,41 @@
 <!doctype html>
-<html lang="en">
+<html lang="de">
   <head>
     <meta charset="UTF-8" />
-    <title>Recipe Picker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Fünf zufällige Ideen fürs Abendessen der Woche." />
+    <title>Rezeptauswahl</title>
+    <link rel="icon" type="image/svg+xml" href="design/assets/maxtasy.svg" />
+    <link rel="stylesheet" href="design/styles.css" />
     <link rel="stylesheet" href="styles.css" />
+    <script>
+      // Dark is the default; follow the system if it asks for light.
+      if (matchMedia('(prefers-color-scheme: light)').matches) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    </script>
   </head>
 
   <body>
-    <div class="container">
-      <h1>🍳 Recipe Picker</h1>
+    <main class="container">
+      <header class="page-header">
+        <h1>Rezeptauswahl</h1>
+        <p class="lede">Fünf Ideen fürs Abendessen der Woche, zufällig gewählt.</p>
+        <button id="generateBtn" class="mx-btn mx-btn--primary mx-btn--lg" disabled>
+          5 Rezepte auswählen
+        </button>
+        <button id="resetBtn" class="mx-btn mx-btn--ghost mx-btn--sm" hidden>
+          Verlauf zurücksetzen
+        </button>
+      </header>
 
-      <button id="generateBtn">Pick 5 Recipes</button>
-
+      <p id="status" class="status" role="status" aria-live="polite"></p>
       <div id="recipeList"></div>
-    </div>
+    </main>
 
     <footer>
-      <i>Total recipes: <span id="totalRecipes"></span></i>
-      <i>Last updated: June 5th, 2026</i>
+      <span>Rezepte insgesamt: <span id="totalRecipes" class="mono">–</span></span>
+      <span>Zuletzt aktualisiert: <time datetime="2026-12-15">15. Dezember 2026</time></span>
     </footer>
 
     <script src="app.js"></script>
